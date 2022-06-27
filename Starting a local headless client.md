@@ -1,5 +1,3 @@
-# Starting a local headless client
-
 Make sure your shell is in the correct directory and that your virtual environment is active (`source venv/bin/activate` if you haven't done it already), then import `LocalHeadlessClient`.
 
 ```python
@@ -25,7 +23,7 @@ hc = LocalHeadlessClient("...", config="/path/to/config.json")
 
 The `.wait_for_ready()` method will block until the headless client has finished starting up. This ensures that we don't try to run any commands until the headless client is ready, otherwise they will throw an exception. In code, you should always call this function and wait for it to return immediately after starting the headless client to ensure you don't run any commands too early.
 
-## Interacting with the headless client
+# Interacting with the headless client
 
 At this point the headless client is fully started and we can call some methods. Lets try `.status()`.
 
@@ -52,7 +50,7 @@ You'll also notice that this isn't traditional headless client output. This is a
 
 Each command has a different return type, so check the [documentation](https://docs.glitchfur.net/NeosVR-Headless-API/) to see what methods are available.
 
-## Examples
+# Examples
 
 These examples don't have any logical rhyme or reason, they just show how to use the library.
 

@@ -1,13 +1,11 @@
-# Getting started
-
-## Prerequisites
+# Prerequisites
 
 You will need
 
 - A Linux distribution with a working headless client setup.
 - A relatively modern version of Python 3 installed. Python 2 is not supported.
 
-## Setup
+# Setup
 
 Clone this repository and change directories into it.
 
