@@ -4,8 +4,6 @@ Make sure your shell is in the correct directory and that your virtual environme
 from neosvr_headless_api import LocalHeadlessClient
 ```
 
-**LocalHeadlessClient** will allow you to start a headless client on your own machine. There is also **RemoteHeadlessClient** that will let you connect to a headless client on another machine, but that will be discussed later.
-
 You can create a new headless client by calling `LocalHeadlessClient` with the path to your headless client, meaning the folder that `Neos.exe` is in:
 
 ```python
@@ -49,6 +47,8 @@ This will execute the `status` command in the headless client. Almost all of the
 You'll also notice that this isn't traditional headless client output. This is actually a `dict`, with each line of information being its own key. Numbers like `max_users` are automatically converted to `int`. NeosVR-Headless-API does the heavy lifting for you of parsing command output and turning it into the appropriate Python data types. It will also make a best effort at handling sessions with complex data such as multi-line world names and descriptions. This means developers can get straight to coding without having to deal with substrings, splits, and regex to work with the data.
 
 Each command has a different return type, so check the [documentation](https://docs.glitchfur.net/NeosVR-Headless-API/) to see what methods are available.
+
+If you'd like to know how to control headless clients remotely, head over to [[Starting a remote headless client]].
 
 # Examples
 
