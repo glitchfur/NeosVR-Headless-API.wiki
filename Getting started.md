@@ -23,7 +23,7 @@ pip install -r requirements.txt
 ```
 **Notes**:
 
-- On some distros Python 2 is still the default instead of Python 3. Make sure you are using Python 3. You may need to explicitly use `python3` instead of `python` for these commands.
+- On some distributions Python 2 is still the default instead of Python 3. Make sure you are using Python 3. You may need to explicitly use `python3` instead of `python` for these commands.
 - The second line assumes you're using `bash`. If you're using another shell you'll have to use one of the other activation scripts in the `bin` directory.
 - Depending on your distribution, you may need to install another package to be able to create virtual environments. Follow the instructions that appear on screen or follow your distribution's documentation for info on how to do this.
 

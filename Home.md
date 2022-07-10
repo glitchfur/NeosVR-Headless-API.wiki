@@ -1,6 +1,6 @@
 # NeosVR-Headless-API
 
-This is the wiki for **NeosVR-Headless-API**. It is a Python wrapper and API for the NeosVR [headless client](https://wiki.neos.com/Headless_Client) which enables programmatic control, both locally and remotely.
+This is the wiki for **NeosVR-Headless-API**. It is a Python wrapper and API for the NeosVR [headless client](https://wiki.neos.com/Headless_Client) which enables programmatic control of the headless client both locally and remotely.
 
 At the moment, this library will only work on **Linux** systems. Please make sure your Mono version is up to date and that you're able to launch the headless client by itself first before attempting to use this library.
 
@@ -8,13 +8,13 @@ If you're ready to jump right in, check out the [[Getting started]] page.
 
 Also, check out [[Issues and known bugs]] for stuff to be aware of.
 
-Finally, [online documentation](https://docs.glitchfur.net/NeosVR-Headless-API) explaining all the methods available and their syntax.
+Finally, the [online documentation](https://docs.glitchfur.net/NeosVR-Headless-API) explains all the methods available and their syntax.
 
 ## FAQ
 
 ### What is a "wrapper?"
 
-NeosVR-Headless-API starts the headless client itself and hooks into the console to "type" commands, and it captures the output of those commands. In other words, it "wraps" around the headless client console and assumes total control of it. This means this library can be used on a completely vanilla headless client - no plugins required.
+NeosVR-Headless-API starts the headless client itself and hooks into the console to "type" commands, then it captures the output of those commands. In other words, it "wraps" around the headless client console and assumes total control of it. This means this library can be used on a completely vanilla headless client - no plugins required.
 
 ### What projects or events have used this?
 
