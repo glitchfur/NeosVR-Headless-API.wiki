@@ -8,6 +8,12 @@ You still need to follow the [[Getting started]] guide to get NeosVR-Headless-AP
 
 ## Running the container
 
+The image can be obtained with the following command:
+
+```
+$ docker pull ghcr.io/glitchfur/neosvr-headless-api
+```
+
 It is strongly recommended to start the container using the supplied sample Docker Compose file. Download [docker-compose.sample.yml](https://github.com/glitchfur/NeosVR-Headless-API/blob/master/docker-compose.sample.yml) to a directory of your choice (also rename it if you'd like). Settings that have to be changed are the environment variables `STEAMBETA`, `STEAMBETAPASSWORD`, and `STEAMLOGIN`. See [shadowpanther's repo](https://github.com/shadowpanther/neosvr-headless) for information on how to supply these values.
 
 You may add the `--port` parameter to `command` if you wish to run the RPC server on a different port, just make sure that you also update the forwarded `ports:` accordingly.
@@ -15,7 +21,7 @@ You may add the `--port` parameter to `command` if you wish to run the RPC serve
 You can start the Docker container in a detached state like so:
 
 ```
-# docker-compose -f docker-compose.yml up -d
+$ docker-compose -f docker-compose.yml up -d
 ```
 
 To bring it back down, simply replace `up -d` with `down`.
@@ -50,5 +56,5 @@ Relative to your Docker Compose file, the container should have created `Config`
 If the container created these folders, they were probably created with `root` permissions and are hence unwriteable. The container drops `root` permissions when it no longer needs them, so you'll need to make these directories writeable by a standard user:
 
 ```
-# chown -R username:username Config/ Logs/
+$ chown -R username:username Config/ Logs/
 ```
