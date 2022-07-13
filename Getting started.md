@@ -3,7 +3,7 @@
 You will need
 
 - A Linux distribution with a working headless client setup.
-- A relatively modern version of Python 3 installed. Python 2 is not supported.
+- Minimum Python version is 3.7, recommended is 3.9 or later. Python 2 is not supported.
 
 # Setup
 
