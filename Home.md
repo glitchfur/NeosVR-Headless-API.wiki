@@ -6,6 +6,8 @@ At the moment, this library will only work on **Linux** systems. Please make sur
 
 If you're ready to jump right in, check out the [[Getting started]] page.
 
+If you run a headless client in a Docker container, check out our [[Docker container]] page.
+
 Also, check out [[Issues and known bugs]] for stuff to be aware of.
 
 Finally, the [online documentation](https://docs.glitchfur.net/NeosVR-Headless-API) explains all the methods available and their syntax.
